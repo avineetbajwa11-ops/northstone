@@ -675,3 +675,62 @@ img {
     min-width: 0;
   }
 }
+/* NORTHSTONE FINAL DESIGN FIX */
+
+body {
+  background: var(--dark);
+  color: var(--white);
+  font-family: 'Manrope', sans-serif;
+}
+
+a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.logo {
+  color: var(--cream) !important;
+}
+
+.hero h1 {
+  color: #fff !important;
+}
+
+.hero-content .eyebrow {
+  color: #c8b58e;
+}
+
+.hero-content > p {
+  color: #e5e3dc;
+}
+
+.btn-text {
+  color: #fff !important;
+}
+
+.btn-primary {
+  color: #151711 !important;
+}
+
+.nav a {
+  color: #dddcd5 !important;
+}
+
+.header {
+  background: #111310;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12,15,12,.94),
+      rgba(12,15,12,.72) 48%,
+      rgba(12,15,12,.16)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(12,15,12,.6),
+      transparent 35%
+    );
+}
